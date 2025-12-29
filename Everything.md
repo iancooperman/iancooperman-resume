@@ -44,8 +44,9 @@ IT Support Technician with experience managing large device fleets and providing
     <p>September 2017 - June 2021</p>
 </div>
 
-Bachelor of Science, Computer Science
-- GPA: 3.85
+Bachelor of Science, Computer Science, *cum laude* (GPA: 3.81)
+- **Revlevant Coursework**: Data Structures & Algorithms, Software Engineering, Databases, Operating Systems–adjacent Systems Design, Programming in C/C++ and Java, Artificial Intelligence, Machine Learning, Information Retrieval
+- **Academic Highlights**: Dean's Honor List (10 semesters)
 
 
 ## &#xecfa; Skills
